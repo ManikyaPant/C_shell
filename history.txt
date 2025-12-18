@@ -1,0 +1,20 @@
+nvim
+nvim output.txt
+grep
+grep "main" < output.txt
+grep
+grep "main" < output.txt > output1.txt
+cat
+cat output1.txt
+sleep
+sleep 10
+ps
+ps -a
+sleep
+sleep 10 &
+sleep
+sleep 10
+history
+shell
+nvim
+nvim test.cpp
